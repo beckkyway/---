@@ -1,0 +1,108 @@
+import type { Sport } from '@/types'
+
+export const sports: Sport[] = [
+  {
+    id: 'formula1',
+    name: 'Formula 1',
+    slug: 'formula1',
+    description: 'The pinnacle of motorsport. Red Bull Racing dominates the grid at 300km/h with two constructor championships back-to-back.',
+    image: 'https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=1200&q=80',
+    color: '#e8002d',
+    events: [
+      {
+        id: 'f1-bahrain',
+        title: 'Bahrain Grand Prix',
+        date: '2026-03-02',
+        location: 'Sakhir, Bahrain',
+        sport: 'Formula 1',
+        image: 'https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=600&q=80',
+        description: 'Season opener under floodlights in the desert.',
+      },
+      {
+        id: 'f1-monaco',
+        title: 'Monaco Grand Prix',
+        date: '2026-05-25',
+        location: 'Monte Carlo, Monaco',
+        sport: 'Formula 1',
+        image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80',
+        description: 'The jewel of the F1 calendar. Narrow streets, maximum precision.',
+      },
+    ],
+  },
+  {
+    id: 'cliff-diving',
+    name: 'Cliff Diving',
+    slug: 'cliff-diving',
+    description: 'Elite divers plunge from 27-meter platforms into the wild ocean below. Pure adrenaline at its most raw.',
+    image: 'https://images.unsplash.com/photo-1547586696-ea22b4d4235d?w=1200&q=80',
+    color: '#0099cc',
+    events: [
+      {
+        id: 'cd-azores',
+        title: 'Red Bull Cliff Diving — Azores',
+        date: '2026-06-14',
+        location: 'São Miguel, Azores',
+        sport: 'Cliff Diving',
+        image: 'https://images.unsplash.com/photo-1547586696-ea22b4d4235d?w=600&q=80',
+        description: 'Volcanic cliffs meet the Atlantic. A breathtaking venue.',
+      },
+    ],
+  },
+  {
+    id: 'bmx',
+    name: 'BMX',
+    slug: 'bmx',
+    description: 'Two wheels, no limits. Red Bull athletes push BMX into dimensions nobody imagined possible.',
+    image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&q=80',
+    color: '#ff6b00',
+    events: [
+      {
+        id: 'bmx-bc-one',
+        title: 'Red Bull BMX Masters',
+        date: '2026-07-20',
+        location: 'Barcelona, Spain',
+        sport: 'BMX',
+        image: 'https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80',
+        description: 'The world\'s best BMX riders battle under Mediterranean skies.',
+      },
+    ],
+  },
+  {
+    id: 'skateboarding',
+    name: 'Skateboarding',
+    slug: 'skateboarding',
+    description: 'Street culture meets elite competition. Red Bull skaters redefine what\'s possible on four wheels.',
+    image: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=1200&q=80',
+    color: '#9b59b6',
+    events: [
+      {
+        id: 'skate-sb',
+        title: 'Red Bull Skate Battle',
+        date: '2026-08-10',
+        location: 'Los Angeles, USA',
+        sport: 'Skateboarding',
+        image: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80',
+        description: 'LA\'s streets become the arena for the world\'s best street skaters.',
+      },
+    ],
+  },
+  {
+    id: 'gaming',
+    name: 'Esports',
+    slug: 'gaming',
+    description: 'The arena has moved online. Red Bull Esports athletes compete for glory in the digital battleground.',
+    image: 'https://images.unsplash.com/photo-1504215680853-026ed2a45def?w=1200&q=80',
+    color: '#00ff88',
+    events: [
+      {
+        id: 'esports-lol',
+        title: 'Red Bull Esports Championship',
+        date: '2026-09-05',
+        location: 'Online / Berlin, Germany',
+        sport: 'Esports',
+        image: 'https://images.unsplash.com/photo-1504215680853-026ed2a45def?w=600&q=80',
+        description: 'Elite gamers compete for the ultimate prize in digital sports.',
+      },
+    ],
+  },
+]
